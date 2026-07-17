@@ -1,0 +1,14 @@
+# Ignore database config and sql files if they contain sensitive data
+# But for this portfolio project, we might keep SQL. Just ignoring uploads and system files.
+
+# Ignore uploaded user profile images to avoid cluttering the repository
+assets/uploads/*
+!assets/uploads/.gitkeep
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Optional: Ignore IDE specific folders
+.vscode/
+.idea/
